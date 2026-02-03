@@ -1,0 +1,86 @@
+Options -MultiViews
+RewriteEngine On    # Turn on the rewriting engine
+
+
+#Redirect /index_copy /
+
+RewriteRule ^property/(.*)$ /naylius/ [R=301,L]
+
+RewriteRule ^Search(.*)$ /naylius/ [R=301,L]
+RewriteRule ^search(.*)$ /naylius/ [R=301,L]
+
+Redirect 301 /Lettings-Department /naylius/property-to-let
+
+RewriteRule ^contact-us(.*)$ /naylius/contact.php [R=301,L]
+
+
+
+RewriteRule ^property/residential/for-rent/(.*)$ /naylius/property-to-let [R=301,L]
+RewriteRule ^property/residential/for-sale/(.*)$ /naylius/property-for-sale [R=301,L]
+
+#RewriteRule    ^index/?$    index.php    [NC,L]    # Handle requests for "home"
+
+RewriteRule    ^about/?$    about.php    [NC,L]    # Handle requests for "about"
+RewriteRule    ^contact    contact.php    [NC,L]    # Handle requests for "contact"
+
+RewriteRule    ^fees-to-tenants/?$    fees-to-tenants.php    [NC,L]    # Handle requests for "contact"
+RewriteRule    ^fees-to-landlords/?$    fees-to-landlords.php    [NC,L]    # Handle requests for "contact"
+RewriteRule    ^cookie-policy/?$    cookie-policy.php    [NC,L]    # Handle requests for "contact"
+RewriteRule    ^privacy-policy/?$    privacy-policy.php    [NC,L]    # Handle requests for "contact"
+RewriteRule    ^terms-conditions/?$    terms-conditions.php    [NC,L]    # Handle requests for "contact"
+RewriteRule    ^sitemap/?$    sitemap.php    [NC,L]    # Handle requests for "contact"
+
+RewriteRule    ^testimonials/?$    testimonials.php    [NC,L]    # Handle requests for "testimonials"
+RewriteRule    ^gallery/?$    gallery.php    [NC,L]    # Handle requests for "gallery"
+RewriteRule    ^property-to-let/?$    property-to-let.php    [NC,L]    # Handle requests for "publications"
+RewriteRule    ^property-for-sale/?$    property-for-sale.php    [NC,L]    # Handle requests for "publications"
+
+RewriteRule    ^sales-properties-map/?$    sales-properties-map.php    [NC,L]    # Handle requests for "publications"
+RewriteRule    ^lettings-properties-map/?$    lettings-properties-map.php    [NC,L]    # Handle requests for "publications"
+
+RewriteRule    ^residential-sales/?$ residential-sales.php [NC,L]    # Handle requests for "publications"
+RewriteRule    ^sales-guide/?$ sales-guide.php [NC,L]    # Handle requests for "publications"
+
+
+RewriteRule    ^lettings-services/?$ lettings-services.php [NC,L]    # Handle requests for "publications"
+
+RewriteRule    ^lettings-guide-landlords/?$ lettings-guide-landlords.php [NC,L]    # Handle requests for "publications"
+RewriteRule    ^lettings-guide-tenants/?$ lettings-guide-tenants.php [NC,L]    # Handle requests for "publications"
+RewriteRule    ^property-management/?$ property-management.php [NC,L]    # Handle requests for "publications"
+
+RewriteRule    ^testimonials/?$ testimonials.php [NC,L]    # Handle requests for "publications"
+RewriteRule    ^free-valuation/?$ free-valuation.php [NC,L]    # Handle requests for "publications"
+
+RewriteRule    ^tenancy-information/?$ tenancy-information.php [NC,L]    # Handle requests for "publications"
+
+
+
+RewriteRule    ^logout/?$    /naylius/includes/logout.php    [NC,L]    # Handle requests for "logout"
+RewriteRule    ^login/?$    login.php    [NC,L]    # Handle requests for "login"
+RewriteRule    ^reset-password-request/?$    reset-request.php    [NC,L]    # Handle requests for "request password reset"
+RewriteRule    ^reset-password/?$    reset-pass.php    [NC,L]    # Handle requests for "reset password"
+RewriteRule    ^register/?$    register.php    [NC,L]    # Handle requests for "register"
+RewriteRule    ^error/?$    error.php    [NC,L]    # Handle requests for "error"
+
+RewriteRule    ^property-listings/([A-Za-z0-9-]+)/?$    property.php?product_name=$1    [NC,L,QSA]    # Process publication
+
+RewriteRule    ^admin/?$    /naylius/admin/index.php    [NC,L]    # Handle requests for "admin"
+
+RewriteRule    ^property-pdf/([A-Za-z0-9-]+)/?$    /naylius/feature_testing/tcpdf_pdf/create_pdf/create_pdf.php?product_name=$1    [NC,L,QSA]    # Process publication
+
+RewriteRule    ^window-card/([A-Za-z0-9-]+)/?$    /naylius/feature_testing/tcpdf_pdf/create_pdf/create_window_pdf.php?product_name=$1    [NC,L,QSA]    # Process publication
+
+RewriteRule    ^property-epc/([A-Za-z0-9-]+)/?$    /naylius/feature_testing/epc_creation/index.php?product_name=$1    [NC,L,QSA]    # Process publication
+
+RewriteRule    ^property-co2/([A-Za-z0-9-]+)/?$    /naylius/feature_testing/epc_creation/index1.php?product_name=$1    [NC,L,QSA]    # Process publication
+
+ErrorDocument 400 /naylius/error.php
+ErrorDocument 401 /naylius/error.php
+ErrorDocument 403 /naylius/error.php
+ErrorDocument 404 /naylius/error.php
+ErrorDocument 500 /naylius/error.php
+
+
+
+
+

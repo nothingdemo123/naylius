@@ -1,0 +1,275 @@
+/**************************************************************
+******************         BLOG          ********************
+**************************************************************/
+
+.blog-post-list{
+    display:none;   
+}
+.blog article {
+    background: #fff;
+    border: 1px solid #e9e9e9;
+    border-radius: 3px;
+    box-shadow: 5px 5px 10px #d4d2d2;
+    margin-bottom: 1em;
+    width: 100%;
+}
+
+
+#catblogoutput {
+    width: 100%;
+}
+.blog h1 {
+    color: #55c7dc;
+    font-size: 2em;
+    font-weight: 900;
+    line-height: 1.3em;
+    margin-bottom: 1em;
+    text-align: center;
+}
+.pageContent.blog {
+    *zoom: 1;
+    padding: 1em;
+    max-width: 1280px;
+    margin:0 auto;
+}
+.pageContent.blog:before,
+.pageContent.blog:after {
+    content: "";
+    display: table;
+}
+.pageContent.blog:after {
+    clear: both;
+}
+.blog article {
+    background: #fff;
+    border: 1px solid #e9e9e9;
+    border-radius: 3px;
+    box-shadow: 5px 5px 10px #d4d2d2;
+    margin-bottom: 1em;
+    width: 100%;
+}
+.blog article img {
+    border-radius: 3px 3px 0 0;
+}
+.blog-summary {
+    padding: 1em;
+}
+.post-title {
+    font-size: 1.2em;
+    font-weight: 900;
+    text-transform: none;
+}
+.post-title a:link, .post-title a:visited, .post-title a:active {
+    color: #55c7dc;
+}
+.post-title a:hover {
+    color: #e7dee1;
+}
+.blog-summary p,
+.post-details {
+    color: #8f8f8f;
+}
+.post-details {
+    font-size: 0.8em;
+    margin-bottom: 1em;
+}
+.post-read-more.button {
+    background: #e6e6e6;
+    border-radius: 4px;
+    padding: 5px 10px 5px 10px;
+    color: #676767;
+    font-size: 0.9em;
+    margin-bottom: 0;
+}
+.post-read-more.button:hover {
+    background: #c9c8c8;
+}
+.full-post-feat-image {
+    margin-bottom: 1em;
+}
+.full-post-content {
+    font-size: 1rem;
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 1em;
+}
+.full-post-content h2 {
+    color: #00B1EB;
+    font-size: 1.5em;
+    font-weight: 900;
+    margin: 1em 0 1em 0;
+    text-transform: none;
+}
+.full-post-content h3 {
+    font-size: 1.4em;
+    margin: 1.75em 0;
+}
+.full-post-content img {
+    display: inline;
+    width: auto;
+}
+.blog article .full-post-feat-image {
+    border-radius: 0;
+    max-width: 500px;
+    margin: 0 auto 2em auto;
+}
+.blog article.full-blog-post .full-post-content img {
+    margin: 1em auto;
+}
+
+.full-post-content p {
+    color: #698292 !important;
+    font-size: 1.2em !important;
+    text-align:center !important;
+    text-align: left !important;
+}
+
+.full-post-content ul {
+    color: #698292 !important;
+    font-size: 1em !important;
+
+}
+.full-post-content ul ul {
+	padding-left: 40px;
+}
+
+.blog-further-reading {
+    position: relative;
+    float: left;
+    width: 100%;
+}
+
+.blog-post-social-icons {
+    margin-bottom: 3em;
+    text-align: center;
+}
+.blog-post-social-icons .sharing-icon {
+    display: inline-block;
+    height: 32px;
+    width: 32px;
+    position: relative;
+    margin: 0 0.1em;
+}
+
+
+
+/****************************************************************************************************************
+*****************************************************************************************************************
+********************                  OVER 600 PIXELS WIDE            ****************************
+*****************************************************************************************************************
+****************************************************************************************************************/
+@media (min-width: 37.5em) {
+    /**************************************************************
+    *************    MASONRY (BLOG & STORIES)      ****************
+    **************************************************************/
+    /* blog listings page */
+    .blog-post-preview.grid-sizer,
+    .blog .post-preview {
+        width: 49%;
+    }
+    .blog-post-preview.gutter-sizer {
+        width: 2%;
+    }
+    /* blog detail page */
+    .grid-sizer.full-post {
+        width: 100%;
+    }
+    .gutter-sizer.full-post {
+        width: 0;
+    }
+    /* blog detail page - additional reading */
+    .blog-further-reading .grid-sizer,
+    .blog-further-reading .post-preview {
+        width: 49%;
+    }
+    .blog-further-reading .gutter-sizer {
+        width: 2%;
+    }
+    /* stories page */
+    .story,
+    .stories-container .grid-sizer {
+        width: 45%;
+    }
+    .stories-container .gutter-sizer {
+        width: 10%;
+    }
+    
+}
+/****************************************************************************************************************
+*****************************************************************************************************************
+********************                  OVER 700 PIXELS WIDE  - THREE COLUMN           ****************************
+*****************************************************************************************************************
+****************************************************************************************************************/
+@media (min-width: 43.75em) {
+    
+    /**************************************************************
+    ***************         BLOG          ******************
+    **************************************************************/
+    .full-post-content {
+        font-size: 1.3rem;
+    }
+    
+}
+
+
+/****************************************************************************************************************
+*****************************************************************************************************************
+***************************                  OVER 1000 PIXELS WIDE             ***********************************
+***************************                  - MENU CHANGE                    ***********************************
+*****************************************************************************************************************
+****************************************************************************************************************/
+@media (min-width: 62.5em) {
+    
+    /**************************************************************
+    *************    MASONRY (BLOG & STORIES)      ****************
+    **************************************************************/
+    .pageContent.blog {
+        padding: 2em;
+    }
+    .blog article {
+        margin-bottom: 2em;
+    }
+    .blog-post-preview.grid-sizer,
+    .blog .post-preview,
+    .story {
+        width: 32%;
+    }
+    .blog-post-preview.gutter-sizer {
+        width: 2%;
+    }
+    .story,
+    .stories-container .grid-sizer {
+        width: 30%;
+    }
+    .stories-container .gutter-sizer {
+        width: 5%;
+    }
+    blockquote.story {
+        margin-bottom: 3em;
+    }
+    
+}
+/****************************************************************************************************************
+*****************************************************************************************************************
+***************************                  OVER 1100 PIXELS WIDE             ***********************************
+*****************************************************************************************************************
+****************************************************************************************************************/
+@media (min-width: 68.75em) {
+    /***************************************************************
+    ******************         INDEX         **********************
+    **************************************************************/
+    .seq-tec {
+        float: left;
+        width: 50%;
+    }
+    .newsletter,
+    .where-to-buy-tile {
+        width: 25%;
+    }
+    .newsletter {
+        padding: 1em 1em 1.5em 1em;
+    }
+    .newsletter h2 {
+        font-size: 1.6em;
+    }
+}
